@@ -30,6 +30,7 @@ The Vision files will be located in the respective directories in server.
 ### Which machine?
 You can identify the machine running the analysis by the icon of the App, and color of vertical line encapsulating the block field. 
 For ex. 
+
 ![Message2](https://github.com/Field-Lab/YassVisionSlack-Integration/blob/master/images/message2.png)
 
  
