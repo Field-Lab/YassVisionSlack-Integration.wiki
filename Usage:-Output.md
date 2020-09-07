@@ -11,3 +11,5 @@ These files, generated from Vision-only analysis (for ex. from `vision-auto-sta`
 
 ### Log file 
 The log file will contain all terminal outputs as well as your input command that initiated yass run. The file name describes the experiment date, and date and time of the analysis. For ex. 
+![Log](https://github.com/Field-Lab/YassVisionSlack-Integration/blob/master/images/log_file.png)
+
