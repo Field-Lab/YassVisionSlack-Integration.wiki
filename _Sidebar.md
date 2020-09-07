@@ -6,3 +6,4 @@
     * [Monitoring progress](https://github.com/Field-Lab/YassVisionSlack-Integration/wiki/Usage%3A-Monitoring-progress)
     * [Output](https://github.com/Field-Lab/YassVisionSlack-Integration/wiki/Usage%3A-Output)
 * [Error checks](https://github.com/Field-Lab/YassVisionSlack-Integration/wiki/Error-checks)
+* [Error checks](https://github.com/Field-Lab/YassVisionSlack-Integration/wiki/Future-implementations)
