@@ -25,3 +25,8 @@ Termination of Vision analysis will send a notification the slack channel, for e
 ![Vision_end](https://github.com/Field-Lab/YassVisionSlack-Integration/blob/master/images/vision_end.png)
 
 The Vision files will be located in the respective directories in server. 
+
+
+### Time 
+
+The time-stamp corresponding to completion of each analysis step will be sent to the slack channel as the footer of the notification message. This can be used to estimate how much time it took to complete each step and the whole run. 
