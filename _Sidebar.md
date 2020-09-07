@@ -1,4 +1,4 @@
-* [Home](https://https://github.com/Field-Lab/YassVisionSlack-Integration/wiki/Home)
+* [Home](https://https://github.com/Field-Lab/YassVisionSlack-Integration/wiki)
 * [System requirements](https://github.com/Field-Lab/YassVisionSlack-Integration/wiki/System-requirements)
 * [Usage](https://github.com/Field-Lab/YassVisionSlack-Integration/wiki/Usage)
     * [Console input](https://github.com/Field-Lab/YassVisionSlack-Integration/wiki/Usage%3A-Console-input)
