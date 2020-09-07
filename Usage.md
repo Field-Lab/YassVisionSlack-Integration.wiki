@@ -1,0 +1,1 @@
+Running the script and tracking progression!
