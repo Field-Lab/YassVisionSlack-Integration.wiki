@@ -4,4 +4,4 @@ You can also check the log file for tracking which step the error occurred and w
 
 
 
-Report any errors or bugs 🐛  to [Report_bugs](https://github.com/Field-Lab/YassVisionSlack-Integration/issues). It is actively monitored 👀
+Report any errors or bugs 🐛  to [Report_bugs](https://github.com/Field-Lab/YassVisionSlack-Integration/issues). It will be actively monitored 👀
