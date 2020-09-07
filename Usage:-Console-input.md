@@ -8,6 +8,8 @@ The order of input arguments is as follows:
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
 | **run_yass_sort**  | **.../data/2050-01-01-0/data000/** | **mouse** or **rat** or **monkey** | **true** or **false** | **wn** for whitenoise data, **non-wn** for non-white noise data | **.../BW-12-1-0.48-11111-50x50-60.35.xml** or blank for non-white noise data | leave blank unless you want to change the length of temporal STA |  
 
+❗ If **vision-analysis** field in the input command is set to **false**, then all subsequent fields in the input command for that particular run will be ignored, and no vision-specific files will be generated. ❗ 
+
 ### Command structure for Single run
 Example terminal input for a white noise data 
 ```ruby 
@@ -21,7 +23,7 @@ run_yass_sort /Volumes/.../data/1905-01-01-0/data000/ mouse true non-wn
 ### Command structure for Serial runs (can be a combination of white noise and non-white noise data)
 ❗ Note: For serial runs ❗ 
 * type `run_yass_sort` only at the beginning 
-* always separate runs by a COMMA (,) not a semi-colon (;). Bash reads semicolon and comma differently.  
+* always separate runs by a COMMA (**`,`**) not a semi-colon (**`;`**). Bash reads semicolon and comma differently.  
 
 Example terminal input for 3 serial runs of white noise data, followed by non-white noise data, followed by white noise data
 ```ruby 
