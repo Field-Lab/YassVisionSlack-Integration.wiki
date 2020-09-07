@@ -11,5 +11,33 @@ These files, generated from Vision-only analysis (for ex. from `vision-auto-sta`
 
 ### Log file 
 The log file will contain all terminal outputs as well as your input command that initiated yass run. The file name describes the experiment date, and date and time of the analysis. For ex. 
+
 ![Log](https://github.com/Field-Lab/YassVisionSlack-Integration/blob/master/images/log_file.png)
 
+
+### Example hierarchy:
+
+* 2050-01-01-0
+   * data000    (Vision sorted+analyzed analyzed files)
+   * data001    (Vision sorted+analyzed analyzed files)
+   * .
+   * .
+   * Yass 
+        * data000 (Yass sorted + Vision analyzed files)
+          * .ei
+          * .sta
+          * .params
+          * .globals
+          * .
+          * .
+          * input  (Yass metadata)
+          * output  (Yass metadata)
+        * data001 (Yass sorted + Vision analyzed files)
+          * .ei
+          * .params
+          * .globals
+          * .
+          * .
+          * input  (Yass metadata)
+          * output  (Yass metadata)
+        * log_file
