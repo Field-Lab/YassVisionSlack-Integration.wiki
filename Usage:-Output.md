@@ -1,6 +1,6 @@
 ## Hierarchy of output 
 
-The output files will be relocated from local disk to the server at the end of each run, to the `Experiment-date-piece` directory. The subdirectories and files will be organized in a hierarchy with Vision-only sorted & analyzed files stored a directory level above Yass sorted  Vision analyzed files.  
+The output files will be relocated from local disk to the server at the end of each run, to the appropriate `Experiment-date-piece` directory. The subdirectories and files will be organized in a hierarchy with Vision-only sorted & analyzed files stored a directory level above Yass sorted  Vision analyzed files.  
 
 ### Yass files 
 The files generated from yass+vision analysis will be stored inside the `Yass` directory under `Experiment-date-piece` directory. 
