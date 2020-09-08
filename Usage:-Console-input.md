@@ -22,8 +22,8 @@ run_yass_sort /Volumes/.../data/1905-01-01-0/data000/ mouse true non-wn
 
 ### Command structure for Serial runs (can be a combination of white noise and non-white noise data)
 ❗ Note: For serial runs ❗ 
-* type `run_yass_sort` only at the beginning 
-* always separate runs by a COMMA (**`,`**) not a semi-colon (**`;`**). Bash reads semicolon and comma differently.  
+* Type `run_yass_sort` only at the beginning .
+* Always separate runs by a COMMA (**`,`**) not a semi-colon (**`;`**). Bash reads semicolon and comma differently.  
 
 Example terminal input for 3 serial runs of white noise data, followed by non-white noise data, followed by white noise data
 ```ruby 
