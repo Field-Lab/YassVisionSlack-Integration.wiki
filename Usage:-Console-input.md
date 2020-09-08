@@ -1,6 +1,6 @@
 ## Running the script
 
-The script **run_yass_sort** is present both in Scriabin and Mahler, and it is executable and searchable. To see usage, open a terminal, type `run_yass_sort` and press Enter. It should print the structure and order of input arguments. The script takes one or multiple raw data sets that you want to spike sort. 
+The script **run_yass_sort** is present both in Scriabin and Mahler, and it is executable and searchable. To see usage, open a terminal, type `run_yass_sort` and press Enter. It should print the structure and order of input arguments. The script takes one or multiple raw data sets that you want to spike sort. You don't need to specify the output path. It will automatically store all outputs to the appropriate subdirectory under `Analysis` directory in server (read for more details). 
 
 The order of input arguments is as follows:
 
